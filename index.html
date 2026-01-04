@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Maps Leads Finder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <h1>G-Map Leads</h1>
+            </div>
+            <p class="subtitle">Find business leads instantly with the power of Google Maps</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <div class="search-bar">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="e.g., Digital Marketing Agencies in New York"
+                        autocomplete="off">
+                    <button id="searchBtn">Find Leads</button>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <button id="downloadBtn" class="secondary-btn" disabled>
+                    <i class="fa-solid fa-file-excel"></i> Download Excel
+                </button>
+            </div>
+
+            <div id="loadingState" class="hidden">
+                <div class="loader"></div>
+                <p>Scraping the map...</p>
+            </div>
+
+            <div id="errorState" class="hidden">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span id="errorMessage">Something went wrong.</span>
+            </div>
+
+            <div class="results-container" id="resultsContainer">
+                <!-- Results cards will be injected here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by SerpApi</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
